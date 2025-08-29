@@ -1,0 +1,14 @@
+{
+"language": "Language",
+"english": "English",
+"russian": "Russian",
+"name": "Name",
+"link": "Link",
+"settings": "Settings",
+"type": "Type",
+"users_list": "Users List",
+"node_id": "Node id",
+"retry": "Retry",
+"check_connection": "Check your network connection",
+"loading_error": "Error loading users"
+}
