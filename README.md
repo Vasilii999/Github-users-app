@@ -1,16 +1,35 @@
 # github_users_list_app
 
-A new Flutter project.
+Мобильное приложение, разработанное на Flutter.
 
-## Getting Started
+Проект разработан с использованием следующих технологий:
+- **[Dio](https://pub.dev/packages/dio)** — HTTP клиент для запросов к API
+- **[flutter_bloc](https://pub.dev/packages/flutter_bloc)** — управление состоянием на основе BLoC
+- **[json_annotation](https://pub.dev/packages/json_annotation)** — аннотации для генерации JSON сериализации
+- **[json_serializable](https://pub.dev/packages/json_serializable)** — генерация сериализаторов/десериализаторов JSON
+- **[build_runner](https://pub.dev/packages/build_runner)** — генерация кода на этапе сборки
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+1. Клонируй репозиторий:
+   git clone https://github.com/Vasilii999/Github-users-app
+   cd weather
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+2. Установи зависимости:
+   flutter pub get
+3. Сгенерируй код (если используются json_serializable):
+   flutter pub run build_runner build --delete-conflicting-outputs
+4. Запусти приложение:
+   flutter run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+<img src="assets/screenshots/Screenshot1.png" width="300" />
+<img src="assets/screenshots/Screenshot2.png" width="300" />
+<img src="assets/screenshots/Screenshot3.png" width="300" />
+<img src="assets/screenshots/Screenshot4.png" width="300" />
+<img src="assets/screenshots/Screenshot5.png" width="300" />
+<img src="assets/screenshots/Screenshot6.png" width="300" />
+<img src="assets/screenshots/Screenshot7.png" width="300" />
+<img src="assets/screenshots/Screenshot8.png" width="300" />
+
+
+
